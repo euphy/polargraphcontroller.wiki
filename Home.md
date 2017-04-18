@@ -1,1 +1,3 @@
-Welcome to the polargraphcontroller wiki!
+Polargraph.
+
+Have a look at the wiki https://github.com/euphy/polargraph/wiki
